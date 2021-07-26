@@ -9,7 +9,9 @@
 ##User Routes
 > * GET /api/users - returns a list of user objects
 > * GET /api/users/:userid - returns a single user object based on user id gotten from the pram
+> * GET /api/users/:userid/balance - returns user's balance
 > * PUT /api/users/:userid - updates a single users information returns updated user object
+> * PUT /api/users/:userid/balance - updates user's balance
 
 ##Transaction Routes
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
@@ -23,7 +25,7 @@
 > * GET /api/friends - returns a list of friend objects of the logged in user
 > * GET /api/friends/requests - returns a list of friend requests
 > * POST /api/friends - creates a new friend relationship, returns status 200
-> * DELETE /api/friends/:username - Deletes friend relationship by corresponding username
-> * DELETE /api/friends/requests/:username - Deletes friend request record from database by corresponding username
+> * DELETE /api/friends/:userid - Deletes friend relationship by corresponding user id
+> * DELETE /api/friends/requests/:userid - Deletes friend request record from database by corresponding user id
 
 
