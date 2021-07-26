@@ -10,23 +10,7 @@
 |email| varchar(50)|not null, unique|
 |hashed password| varchar(50)|not null|
 |user_balance| datetime| not null|
-|wallet_id| integer(255)| not null|
 |created_at| datetime| not null|
-
-<br>
-<br>
-
-## Payment_request 
-| Column name | Data type| Details |
-|---|---|---|
-|id| integer| not null, primary key|
-|from_user_id | INTEGER(255)| not null|
-|to_user_id | INTEGER(255)| not null|
-|amount| DECIMAL| not null|
-|crypto_type | INTEGER| not null|
-|created_at | datetime| not null|
-* from_user_id references users table
-* to_user_id references users table
 
 <br>
 <br>
@@ -38,6 +22,7 @@
 |from_user_id| integer| not null|
 |to_user_id| integer| not null|
 |amount| decimal| not null|
+|transaction_status| integer(3)| not null|
 |crypto_type | varchar| not null|
 |created_at | datetime| not null|
 * from_user_id references users table
@@ -46,7 +31,7 @@
 <br>
 <br>
 
-## Crypto_Wallet
+## Wallet
 | Column name | Data type| Details |
 |---|---|---|
 |id| integer| not null, primary key|
@@ -60,13 +45,12 @@
 <br>
 <br>
 
-## Friend_Request
+## Friend
 | Column name | Data type| Details |
 |---|---|---|
-|id| integer| not null, primary key|
-|from_user_id| integer| not null|
+|from_user_id| integer| not null, primary key, foreign key|
 |to_user_id| integer| not null|
-|created_at | datetime| not null|
+|status | Boolean| not null|
 * from_user_id references users table
 * to_user_id references users table
 
