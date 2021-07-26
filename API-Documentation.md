@@ -16,8 +16,8 @@
 ##Transaction Routes
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
 > * GET /api/transactions/requests - returns a list of request-fund objects to the logged in user
-> * POST /api/transactions/payment - creates a new payment record, returns the new payment object
 > * PUT /api/transactions/requests - updates funds transaction status, returns the new fund request object
+> * POST /api/transactions/payment - creates a new payment record, returns the new payment object
 > * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
 
 
@@ -27,5 +27,3 @@
 > * POST /api/friends - creates a new friend relationship, returns status 200
 > * DELETE /api/friends/:userid - Deletes friend relationship by corresponding user id
 > * DELETE /api/friends/requests/:userid - Deletes friend request record from database by corresponding user id
-
-
