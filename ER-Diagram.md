@@ -1,4 +1,4 @@
-![ERD ](https://github.com/Jubintgh/Venmo_clone/blob/main/CoinPal.svg)
+`![ERD ](https://github.com/Jubintgh/Venmo_clone/blob/main/CoinPal.svg)`
 
 
 ## Users
