@@ -17,7 +17,7 @@
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
 > * GET /api/transactions/requests - returns a list of request-fund objects to the logged in user
 > * POST /api/transactions/payment - creates a new payment record, returns the new payment object
-> * POST /api/transactions/requests - creates a new funds request record, returns the new fund request object
+> * PUT /api/transactions/requests - updates funds transaction status, returns the new fund request object
 > * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
 
 
