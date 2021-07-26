@@ -1,0 +1,29 @@
+##Session Routes
+> * GET /api/auth - returns a user object if user is authenticated
+> * POST /api/auth/login - logs the user in, returns a user object if credentials are correct
+> * POST /api/auth/logout - logs the user out, returns an object containing logout message
+> * POST /api/auth/signup - creates new user, logs them in, returns a user object if submitted information validate
+> * GET /api/auth/unauthorized - Returns unauthorized JSON when flask-login authentication fails
+
+
+##User Routes
+> * GET /api/users - returns a list of user objects
+> * GET /api/users/:userid - returns a single user object based on user id gotten from the pram
+> * PUT /api/users/:userid - updates a single users information returns updated user object
+
+##Transaction Routes
+> * GET /api/transactions - returns a list of transaction objects of the logged in user
+> * GET /api/transactions/requests - returns a list of request-fund objects to the logged in user
+> * POST /api/transactions/payment - creates a new payment record, returns the new payment object
+> * POST /api/transactions/requests - creates a new funds request record, returns the new fund request object
+> * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
+
+
+##Friends
+> * GET /api/friends - returns a list of friend objects of the logged in user
+> * GET /api/friends/requests - returns a list of friend requests
+> * POST /api/friends - creates a new friend relationship, returns status 200
+> * DELETE /api/friends/:username - Deletes friend relationship by corresponding username
+> * DELETE /api/friends/requests/:username - Deletes friend request record from database by corresponding username
+
+
