@@ -1,4 +1,4 @@
-![Entity Relationship Diagram - CoinPal](https://github.com/Jubintgh/Venmo_clone/blob/main/about/Untitled%20Diagram.svg)
+![](https://github.com/Jubintgh/Venmo_clone/blob/main/about/Untitled%20Diagram.svg)
 
 ## Users
 | Column name | Data type| Details |
