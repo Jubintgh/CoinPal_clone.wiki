@@ -1,4 +1,4 @@
-##Session Routes
+## Session Routes
 > * GET /api/auth - returns a user object if user is authenticated
 > * POST /api/auth/login - logs the user in, returns a user object if credentials are correct
 > * POST /api/auth/logout - logs the user out, returns an object containing logout message
@@ -6,16 +6,16 @@
 > * GET /api/auth/unauthorized - Returns unauthorized JSON when flask-login authentication fails
 
 
-##User Routes
+## User Routes
 > * GET /api/users - returns a list of user objects
 > * GET /api/users/:userid - returns a single user object based on user id gotten from the pram
 > * PUT /api/users/:userid - updates a single users information returns updated user object
 
-##Wallet Routes
+## Wallet Routes
 > * GET /api/wallet/:userid - returns user's balance
 > * PUT /api/wallet/:userid - updates user's balance
 
-##Transaction Routes
+## Transaction Routes
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
 > * GET /api/transactions/requests - returns a list of "pending" transaction objects for the logged in user
 > * PUT /api/transactions/requests/:requestid - updates transaction status, returns the updated transaction object
@@ -23,7 +23,7 @@
 > * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
 
 
-##Friends
+## Friends
 > * GET /api/friends - returns a list of friend objects of the logged in user
 > * GET /api/friends/requests - returns a list of friend requests
 > * POST /api/friends - creates a new friend relationship, returns status 200
