@@ -9,15 +9,17 @@
 ##User Routes
 > * GET /api/users - returns a list of user objects
 > * GET /api/users/:userid - returns a single user object based on user id gotten from the pram
-> * GET /api/users/:userid/balance - returns user's balance
 > * PUT /api/users/:userid - updates a single users information returns updated user object
-> * PUT /api/users/:userid/balance - updates user's balance
+
+##Wallet Routes
+> * GET /api/wallet/:userid - returns user's balance
+> * PUT /api/wallet/:userid - updates user's balance
 
 ##Transaction Routes
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
-> * GET /api/transactions/requests - returns a list of request-fund objects to the logged in user
-> * PUT /api/transactions/requests - updates funds transaction status, returns the new fund request object
-> * POST /api/transactions/payment - creates a new payment record, returns the new payment object
+> * GET /api/transactions/requests - returns a list of "pending" transaction objects for the logged in user
+> * PUT /api/transactions/requests/:requestid - updates transaction status, returns the updated transaction object
+> * POST /api/transactions/payment - creates a new transaction record, returns the new transaction object
 > * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
 
 
