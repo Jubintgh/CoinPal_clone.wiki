@@ -1,4 +1,4 @@
-**## Register**
+## Register
 
 * > As an unauthorized user, I want to create an account to be able to use the web app's services.
   * > When I click the signup button in the NavBar
@@ -25,13 +25,13 @@
   * > Then It redirects me to a page where I can choose the amount and type of crypto to be transferred
 
 
-##Request funds
+## Request funds
 * > As an authorized user who is currently logged in, I want to request funds from another user.
   * > When I click the request button in the NavBar
   * > Then It redirects me to a page where I can choose the amount, type of crypto and user for the funds to be requested from
 
 
-##Add friends
+## Add friends
 * > As an authorized user who is currently logged in, I want to add another user to my friends list.
   * > When I search the username in the search bar
   * > Then It shows me a list of user's
