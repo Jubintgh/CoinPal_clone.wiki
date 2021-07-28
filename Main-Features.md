@@ -3,6 +3,7 @@
 * Request crypto from other users by their username
 * Choose the type of crypto to send
 * Select the amount of transfer
+* View current balance
 
 ## Keep a friends list of other users
 * Send Friend requests to other users to friends list
