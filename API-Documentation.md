@@ -18,7 +18,7 @@
 ## Transaction Routes
 > * GET /api/transactions - returns a list of transaction objects of the logged in user
 > * GET /api/transactions/requests - returns a list of "pending" transaction objects for the logged in user
-> * PUT /api/transactions/requests/:requestid - updates transaction status, returns the updated transaction object
+> * PUT /api/transactions/requests/:requestid - updates transaction status, returns the updated transaction object when funds request is rejected
 > * POST /api/transactions/payment - creates a new transaction record, returns the new transaction object
 > * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
 
