@@ -26,6 +26,24 @@
   * > When I click the request button in the NavBar
   * > Then It redirects me to a page where I can choose the amount, type of crypto and user for the funds to be requested from
 
+## See Transaction activity
+* > As an authorized user who is currently logged in, I want to check my past transaction activity.
+  * > When I click the Activity button in the NavBar
+  * > Then It shows me a list of my transactions with an appropriate icon for the status of each transaction
+
+## Cancel requested funds
+* > As an authorized user who is currently logged in, I want to cancel the fund request I made to another user
+  * > When I click the Activity button in the NavBar
+  * > Then it shows me a list of my transactions with an appropriate icon for the status of each transaction
+  * > When it shows me a list of my transactions with an appropriate icon for the status of each transaction
+  * > Then I can click the cancel button for the transaction requests I have previously made that are not completed yet
+
+## Reject/Pay requested funds
+* > As an authorized user who is currently logged in, I want to reject the fund request made to me
+  * > When I click the Activity button in the NavBar
+  * > Then it shows me a list of my transactions with an appropriate icon for the status of each transaction
+  * > When it shows me a list of my transactions with an appropriate icon for the status of each transaction
+  * > Then I can click the Reject or Pay button in order to reject the request or accept the request
 
 ## Add friends
 * > As an authorized user who is currently logged in, I want to add another user to my friends list.
@@ -33,6 +51,21 @@
   * > Then It shows me a list of user's
   * > When It shows me a list of users with an add button on the right side
   * > Then I can click the add button to add the user
+
+## accept friends
+* > As an authorized user who is currently logged in, I want to accept a friend request.
+  * > When I navigate to my contacts page and click on requests
+  * > Then It shows me a list of friend requests made to me
+  * > when It shows me a list of friend requests made to me
+  * > Then I can click the the accept or reject button to reject or add the user to my contact list
+
+## remove friends
+* > As an authorized user who is currently logged in, I want to remove a friend.
+  * > When I navigate to my contacts page
+  * > Then It shows me a list of friends in the contacts list
+  * > when It shows me a list of friends in the contacts list
+  * > Then I can click the remove friend button to delete them from my contacts
+
 
 
 
