@@ -14,10 +14,6 @@
   * > When I click the logout button in the NavBar
   * > Then It logs me out of session and redirects me to the home page as an unauthorized user
 
-## Add funds
-* > As an authorized user who is currently logged in, I want to add funds to my account to be able to make transfers with other users.
-  * > When I click the add funds button from my profile page
-  * > Then It redirects me to a page where I can choose the amount and type of crypto I want to be added
 
 ## Send funds
 * > As an authorized user who is currently logged in, I want to send funds to another user.
