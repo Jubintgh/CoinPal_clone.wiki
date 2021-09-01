@@ -1,4 +1,4 @@
-+ Welcome to the Venmo_clone wiki!
+## Welcome to the Venmo_clone wiki!
 
  - [API Documentation](https://github.com/Jubintgh/CoinPal_clone/wiki/API-Documentation)
 
