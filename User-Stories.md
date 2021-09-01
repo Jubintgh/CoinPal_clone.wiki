@@ -47,7 +47,7 @@
 
 ## Add friends
 * > As an authorized user who is currently logged in, I want to add another user to my friends list.
-  * > When I search the username in the search bar
+  * > When I click on user on the users list page
   * > Then It shows me a list of user's
   * > When It shows me a list of users with an add button on the right side
   * > Then I can click the add button to add the user
