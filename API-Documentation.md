@@ -16,16 +16,20 @@
 > * PUT /api/wallet/:userid - updates user's balance
 
 ## Transaction Routes
-> * GET /api/transactions - returns a list of transaction objects of the logged in user
+> * GET /api/transactions/:userid - returns a list of transaction objects of the logged in user
 > * GET /api/transactions/requests - returns a list of "pending" transaction objects for the logged in user
-> * PUT /api/transactions/requests/:requestid - updates transaction status, returns the updated transaction object when funds request is rejected
-> * POST /api/transactions/payment - creates a new transaction record, returns the new transaction object
-> * DELETE /api/transactions/requests/:requestId - Deletes the fund request, returns status 200
+> * PUT /api/transactions/<int:id>/<transaction_t> - updates transaction status to rejected or paid, returns the updated transaction object when funds request is rejected
+> * POST /api/transactions/<int:id>/type/<filter_t> - creates a new transaction record that is either of type pay or request, returns the new transaction object
+> * DELETE /api/transactions/<int:id>/delete - Deletes the fund request, returns status 200
 
 
 ## Friends
 > * GET /api/friends - returns a list of friend objects of the logged in user
-> * GET /api/friends/requests - returns a list of friend requests
 > * POST /api/friends - creates a new friend relationship, returns status 200
-> * DELETE /api/friends/:userid - Deletes friend relationship by corresponding user id
-> * DELETE /api/friends/requests/:userid - Deletes friend request record from database by corresponding user id
+> * PUT /api/friends/requests - updates an existing friend request status - (reject/accept) request
+> * DELETE /api/friends - deletes an existing friendship record
+
+## Markets
+> * GET api/markets/search - returns a list of crypto currencies matching the partial string
+> * GET api/markets/coins - returns a list of crypto currencies
+> * GET api/markets/info - returns a list of crypto currency markets
