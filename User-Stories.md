@@ -52,12 +52,19 @@
   * > When It shows me a list of users with an add button on the right side
   * > Then I can click the add button to add the user
 
-## accept friends
+## accept friend request
 * > As an authorized user who is currently logged in, I want to accept a friend request.
   * > When I navigate to my contacts page and click on requests
   * > Then It shows me a list of friend requests made to me
   * > when It shows me a list of friend requests made to me
-  * > Then I can click the the accept or reject button to reject or add the user to my contact list
+  * > Then I can click the the accept add the user to my contact list
+
+## reject friend request
+* > As an authorized user who is currently logged in, I want to reject a friend request.
+  * > When I navigate to my contacts page and click on requests
+  * > Then It shows me a list of friend requests made to me
+  * > when It shows me a list of friend requests made to me
+  * > Then I can click the reject button to reject the user to my contact list
 
 ## remove friends
 * > As an authorized user who is currently logged in, I want to remove a friend.
