@@ -8,4 +8,4 @@ Welcome to the Venmo_clone wiki!
 
 [Main Features](https://github.com/Jubintgh/CoinPal_clone/wiki/Main-Features)
 
-*[User Stories](https://github.com/Jubintgh/CoinPal_clone/wiki/User-Stories)
+ - [User Stories](https://github.com/Jubintgh/CoinPal_clone/wiki/User-Stories)
