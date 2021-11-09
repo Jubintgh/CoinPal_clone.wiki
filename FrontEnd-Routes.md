@@ -1,6 +1,6 @@
+> * `/` - home page(Display live Crypto information if authorized Or Display app information if not authorized)
 > * `/login` 
 > * `/signup`
-> * `/feed` - home page
 > * `/search/` - search users by username
 > * `/user/:username` - user profile page
 > * `/my/friends` - logged in user's friend list
