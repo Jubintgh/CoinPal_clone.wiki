@@ -73,6 +73,11 @@
   * > when It shows me a list of friends in the contacts list
   * > Then I can click the remove friend button to delete them from my contacts
 
-
+## Check Crypto
+* > As an authorized user who is currently logged in, I want to check the price graph of a specific coin.
+  * > When I Log in
+  * > Then It shows me a search bar
+  * > Then I can search the coin keyword in the search bar
+  * > Then it shows me a live graph of the crypto with updated information
 
 
