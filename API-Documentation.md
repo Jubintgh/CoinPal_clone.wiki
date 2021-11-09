@@ -20,14 +20,14 @@
 > * GET /api/transactions/requests - returns a list of "pending" transaction objects for the logged in user
 > * PUT /api/transactions/<int:id>/<transaction_t> - updates transaction status to rejected or paid, returns the updated transaction object when funds request is rejected
 > * POST /api/transactions/<int:id>/type/<filter_t> - creates a new transaction record that is either of type pay or request, returns the new transaction object
-> * DELETE /api/transactions/<int:id>/delete - Deletes the fund request, returns status 200
+> * DELETE /api/transactions/<int:id> - Deletes the fund request, returns status 200
 
 
 ## Friends
 > * GET /api/friends - returns a list of friend objects of the logged in user
 > * POST /api/friends - creates a new friend relationship, returns status 200
-> * PUT /api/friends/requests - updates an existing friend request status - (reject/accept) request
-> * DELETE /api/friends - deletes an existing friendship record
+> * PUT /api/friends/:id- updates an existing friend request status - (reject/accept) request
+> * DELETE /api/friends/:id - Deletes an existing friendship record
 
 ## Markets
 > * GET api/markets/search - returns a list of crypto currencies matching the partial string
